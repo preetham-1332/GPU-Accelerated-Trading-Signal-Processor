@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data outputs (regenerated on each run)
+data/output/*.csv
+data/output/*.txt
+
+# Keep input data tracked
+!data/input/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
